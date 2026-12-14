@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kampus · BMIS 235 Final Project</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      color: #1f2937;
+      background: #f8fafc;
+      line-height: 1.6;
+    }
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 40px 20px 24px;
+    }
+    h1 {
+      font-size: 2rem;
+      color: #0b2a5b;
+      margin: 0 0 8px;
+    }
+    .subtitle {
+      color: #64748b;
+      margin: 0 0 32px;
+    }
+    section {
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 12px;
+      padding: 24px;
+      margin-bottom: 24px;
+    }
+    h2 {
+      font-size: 1.1rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #c8102e;
+      margin: 0 0 16px;
+    }
+    .item { margin: 0 0 16px; }
+    .item:last-child { margin-bottom: 0; }
+    .label {
+      display: block;
+      font-weight: 700;
+      color: #0b2a5b;
+    }
+    .solution {
+      font-size: 1.15rem;
+      margin: 0 0 24px;
+    }
+    .button {
+      display: block;
+      text-align: center;
+      background: #0b2a5b;
+      color: #ffffff;
+      text-decoration: none;
+      font-size: 1.25rem;
+      font-weight: 700;
+      padding: 18px 24px;
+      border-radius: 10px;
+    }
+    .button:hover, .button:focus { background: #163d7a; }
+    .presentation-link {
+      display: inline-block;
+      font-weight: 700;
+      color: #0b2a5b;
+      font-size: 1.1rem;
+    }
+    footer {
+      text-align: center;
+      color: #64748b;
+      font-size: 0.9rem;
+      padding: 24px 20px 40px;
+    }
+    @media (max-width: 480px) {
+      h1 { font-size: 1.6rem; }
+      section { padding: 18px; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Kampus</h1>
+    <p class="subtitle">BMIS 235 Final Project</p>
+
+    <section>
+      <h2>The Problem</h2>
+      <p class="item"><span class="label">The problem:</span> Zags trying to find and fill subleasing for off campus housing have no single trusted place to look, and it's impossible to keep track of all the events on campus.</p>
+      <p class="item"><span class="label">How I found it:</span> I wasn't able to sign on a house with my friends due to a lack of a subletter and risk of wasted money, and I knew I wasn't the only one who had this kind of experience.</p>
+      <p class="item"><span class="label">What "fixed" looks like:</span> A Gonzaga only site where students can post and look through subleases and a calendar that shows all events on campus.</p>
+    </section>
+
+    <section>
+      <h2>The Solution</h2>
+      <p class="solution">Kampus is a Gonzaga-only community site where Zags can post and browse subleases and see campus events in one place.</p>
+      <a class="button" href="https://gu.kampus-gu.workers.dev/">Open Kampus</a>
+    </section>
+
+    <section>
+      <h2>Did It Work?</h2>
+      <p class="item"><span class="label">How it was used, and by whom:</span> Used by MJ Doughety, a peer who had trouble keeping track of all the events she wanted to go to and doesn't have a subletter for when she goes abroad in the fall.</p>
+      <p class="item"><span class="label">Did it fix the problem? How do I know:</span> Yes. She posted her sublease listing on Kampus, so she now has a place where she can connect with someone looking for somewhere to stay so they could mutually benefit from a sublease.</p>
+      <p class="item"><span class="label">What I changed after testing:</span> I connected a separate Google form so that submissions could be double checked before publicly posted so it is ensured that only Gonzaga students are posting.</p>
+    </section>
+
+    <a class="presentation-link" href="presentation.html">View presentation</a>
+  </main>
+
+  <footer>Cordelia Prendergast · BMIS 235 Final Project</footer>
+</body>
+</html>
