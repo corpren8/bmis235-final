@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cordelia Prendergast · BMIS 235 Final Project</title>
+  <style>
+    * { box-sizing: border-box; }
+    html, body { height: 100%; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      color: #1f2937;
+      background: #ffffff;
+      line-height: 1.45;
+    }
+    .slide {
+      display: none;
+      min-height: 100vh;
+      padding: 6vh 6vw;
+      flex-direction: column;
+    }
+    .slide.active { display: flex; }
+    h1 {
+      font-size: clamp(2.5rem, 5.5vw, 4.5rem);
+      color: #0b2a5b;
+      margin: 0;
+      line-height: 1.1;
+    }
+    .subtitle {
+      font-size: clamp(1.25rem, 2.4vw, 2rem);
+      color: #c8102e;
+      font-weight: 600;
+      margin: 10px 0 0;
+    }
+    .layout {
+      flex: 1;
+      display: grid;
+      grid-template-columns: 1.4fr 1fr;
+      gap: 5vw;
+      align-items: center;
+      margin-top: 5vh;
+    }
+    .problem p {
+      font-size: clamp(1.1rem, 1.8vw, 1.6rem);
+      margin: 0 0 3vh;
+    }
+    .problem p:last-child { margin-bottom: 0; }
+    .label {
+      display: block;
+      font-weight: 700;
+      color: #0b2a5b;
+    }
+    .cards {
+      display: flex;
+      flex-direction: column;
+      gap: 4vh;
+    }
+    .card {
+      display: block;
+      width: 100%;
+      text-align: left;
+      font: inherit;
+      cursor: pointer;
+      text-decoration: none;
+      background: #0b2a5b;
+      color: #ffffff;
+      border: none;
+      border-radius: 18px;
+      padding: 5vh 3vw;
+      font-size: clamp(1.6rem, 3vw, 2.6rem);
+      font-weight: 700;
+      transition: transform 0.15s ease, background 0.15s ease;
+    }
+    .card.alt { background: #c8102e; }
+    .card:hover, .card:focus { transform: translateY(-3px); background: #163d7a; }
+    .card.alt:hover, .card.alt:focus { background: #a50d26; }
+    .card .hint {
+      display: block;
+      font-size: clamp(0.95rem, 1.4vw, 1.2rem);
+      font-weight: 400;
+      opacity: 0.85;
+      margin-top: 8px;
+    }
+    .back {
+      align-self: flex-start;
+      font-size: clamp(1.1rem, 1.8vw, 1.5rem);
+      color: #0b2a5b;
+      font-weight: 700;
+      text-decoration: none;
+      margin-bottom: 3vh;
+    }
+    .back:hover, .back:focus { text-decoration: underline; }
+    .takeaways {
+      flex: 1;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 3vw;
+      margin-top: 5vh;
+      align-items: start;
+    }
+    .takeaway {
+      border-top: 6px solid #c8102e;
+      padding-top: 2vh;
+    }
+    .takeaway h2 {
+      font-size: clamp(1.4rem, 2.4vw, 2.1rem);
+      color: #0b2a5b;
+      margin: 0 0 2vh;
+    }
+    .takeaway p {
+      font-size: clamp(1.05rem, 1.6vw, 1.45rem);
+      margin: 0;
+    }
+    @media (max-width: 800px) {
+      .layout, .takeaways { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <section class="slide active" id="landing">
+    <h1>Cordelia Prendergast</h1>
+    <p class="subtitle">BMIS 235 · Final Project</p>
+    <div class="layout">
+      <div class="problem">
+        <p><span class="label">The problem:</span> Zags trying to find and fill subleasing for off campus housing have no single trusted place to look, and it's impossible to keep track of all the events on campus.</p>
+        <p><span class="label">How I found it:</span> I wasn't able to sign on a house with my friends due to a lack of a subletter and risk of wasted money, and I knew I wasn't the only one who had this kind of experience.</p>
+        <p><span class="label">What "fixed" looks like:</span> A Gonzaga only site where students can post and look through subleases and a calendar that shows all events on campus.</p>
+      </div>
+      <div class="cards">
+        <a class="card" href="https://gu.kampus-gu.workers.dev/" target="_blank" rel="noopener">The solution<span class="hint">Open Kampus →</span></a>
+        <button class="card alt" type="button" onclick="showSlide('takeaways')">Takeaways<span class="hint">What I learned →</span></button>
+      </div>
+    </div>
+  </section>
+
+  <section class="slide" id="takeaways">
+    <a class="back" href="#landing" onclick="showSlide('landing'); return false;">← Back</a>
+    <h1>Takeaways</h1>
+    <div class="takeaways">
+      <div class="takeaway">
+        <h2>What this made me think</h2>
+        <p>This made me think about why something like this didn't exist sooner, or what made it fail in the past. I feel like it is such a common experience to have trouble finding a subletter, so I was curious to try and solve the problem.</p>
+      </div>
+      <div class="takeaway">
+        <h2>My biggest lesson</h2>
+        <p>I would tell someone starting this project tomorrow that they should go into it with an open and curious mind, and have fun experimenting with AI and GitHub to bring an idea to life.</p>
+      </div>
+      <div class="takeaway">
+        <h2>The hardest part and how I got through it</h2>
+        <p>I would say the hardest part of the process was combining AI with GitHub and Cloudflare to make an actual functioning website, and using Claude Code to do so. It was something foreign to me, so it took a while to get the hang of it and understand what I was doing.</p>
+      </div>
+    </div>
+  </section>
+
+  <script>
+    function showSlide(id) {
+      var slides = document.querySelectorAll('.slide');
+      for (var i = 0; i < slides.length; i++) {
+        slides[i].classList.toggle('active', slides[i].id === id);
+      }
+      window.scrollTo(0, 0);
+    }
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'ArrowRight') showSlide('takeaways');
+      if (e.key === 'ArrowLeft' || e.key === 'Escape') showSlide('landing');
+    });
+  </script>
+</body>
+</html>
